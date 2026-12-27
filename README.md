@@ -4,6 +4,12 @@ Web app to manage vehicles, maintenance, reminders, costs, documents and problem
 
 Built with Next.js 16 (App Router), TypeScript, Tailwind 4, PostgreSQL, Drizzle, Zod and Recharts.
 
+## Try it in the browser
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/erblinqereti/fleet-management-and-vehicle-maintenance-system?quickstart=1)
+
+Starts a private demo with 56 invented vehicles. The first start takes a few minutes, then the app opens in a new tab (or open port 3000 in the *Ports* tab). Sign in with `admin@demo.local`, `manager@demo.local` or `employee@demo.local`, password `demo-password-1`. Keep the port private: that password is public. This is for trying things out, not for real data.
+
 ## Run with Docker (recommended)
 
 1. Create a file named `.env` next to `docker-compose.yml`:
